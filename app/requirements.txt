@@ -1,0 +1,10 @@
+fastapi
+pydantic
+uvicorn
+mysql-connector-python
+pandas
+polars
+streamlit
+requests
+httpx
+matplotlib

@@ -1,0 +1,9 @@
+FROM python:3.12-slim
+WORKDIR /app
+ADD ./app /app
+RUN pip install --no-cache-dir -r /app/requirements.txt
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+
+# docker build -t img_ventas .
+# docker run --name ventas -e HOST_DB=10.95.146.202 -e PASS_DB=root -p 8005:8000 img_ventas
