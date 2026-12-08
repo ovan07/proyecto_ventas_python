@@ -2,7 +2,6 @@ import streamlit as st
 import httpx as http
 import pandas as pd
 import matplotlib.pyplot as plt
-import os
 from datetime import date
 
 url = "http://localhost:8005"
